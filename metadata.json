@@ -1,0 +1,8 @@
+{
+  "name": "TDF24.SHOP",
+  "description": "TDF24.SHOP e-commerce storefront and complete custom WordPress & WooCommerce theme generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
